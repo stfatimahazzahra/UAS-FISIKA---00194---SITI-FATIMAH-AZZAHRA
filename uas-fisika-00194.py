@@ -1,7 +1,3 @@
-# A18.2025.00194
-# SITI FATIMAH AZZAHRA
-# UAS FISIKA - KINEMATIKA
-
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.animation import FuncAnimation
@@ -10,7 +6,6 @@ import matplotlib as mpl
 
 g = 9.81
 angle_deg = 50
-# v0 = 10.0
 v0 = float(input("Masukkan kecepatan awal v0 (m/s): "))
 angle = np.deg2rad(angle_deg)
 vx0 = v0 * np.cos(angle)
@@ -31,10 +26,8 @@ fig, ax = plt.subplots(figsize=(10,5))
 fig.canvas.draw()
 ax.set_aspect('equal', adjustable='box')
 
-# ax.set_xlim(0.1 * x_max, 1.05 * x_max)
 ax.set_xlim(-0.1 * x_max, 1.05 * x_max)
 ax.set_ylim(0, 1.05 * y_max)
-# ax.set_aspect('equal', adjustable='box')
 ax.axis('off')
 
 ax.text(
@@ -165,5 +158,4 @@ frames = int((t_total + 1.0) / dt)
 
 anim = FuncAnimation(fig, update, frames=frames, init_func=init, interval=dt*1000, blit=False)
 
-# plt.tight_layout()
 plt.show()
